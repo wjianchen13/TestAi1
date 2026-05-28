@@ -10,6 +10,9 @@ AndroidData\datas\日常记录\260528_claude code.docx
 # 全局配置
 C:\Users\Administrator\.claude\settings.json
 
+# 本地配置
+.claude/settings.local.json git已经忽略了，本地生效
+
 # 参考文档
 过滤敏感文件
 https://code.claude.com/docs/en/settings#excluding-sensitive-files
